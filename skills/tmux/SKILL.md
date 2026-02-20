@@ -1,9 +1,6 @@
 ---
 name: tmux
-description: "Control tmux sessions by sending keystrokes and scraping pane output. Use when you need an interactive TTY: manipulating existing tmux sessions (e.g. other coding agents), running interactive CLIs that require a TTY (e.g. vim, python REPL, ncurses apps), spawning dev servers or long-running processes that must outlive the agent, or orchestrating multiple coding agents (claude, droid, codex, aider) with shared dev environments. Requires tmux on PATH (macOS/Linux or WSL)."
-compatibility:
-  platforms: [darwin, linux]
-  requires: [tmux]
+description: 'Control tmux sessions by sending keystrokes and scraping pane output. Use when you need an interactive TTY: manipulating existing tmux sessions (e.g. other coding agents), running interactive CLIs that require a TTY (e.g. vim, python REPL, ncurses apps), spawning dev servers or long-running processes that must outlive the agent, or orchestrating multiple coding agents (claude, droid, codex, aider) with shared dev environments. Requires tmux on PATH (macOS/Linux or WSL).'
 ---
 
 # tmux Skill
